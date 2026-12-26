@@ -7,6 +7,8 @@ A small, embeddable APR estimator built with TypeScript and Web Components (Lit)
 
 ## Quick start
 
+Use Node.js 20.19+, 22.12+ or 24 for development. The browser bundle runs independently of Node.js.
+
 1. Install dependencies:
 ```bash
 yarn install
