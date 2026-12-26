@@ -10,20 +10,20 @@
     "lit": "^3.3.1",
     "reflect-metadata": "^0.2.2",
     "typedi": "^0.10.0",
-    "zod": "^4.1.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
     "@typescript-eslint/eslint-plugin": "^8.40.0",
     "@typescript-eslint/parser": "^8.40.0",
-    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.25.9",
     "eslint": "^9.34.0",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.32.0",
-    "happy-dom": "^20.8.3",
+    "happy-dom": "^21.0.4",
     "typescript": "^5.9.2",
-    "vitest": "^4.0.18"
+    "vitest": "^4.1.12"
   },
   "scripts": {
     "lint": "yarn eslint --fix",
